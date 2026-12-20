@@ -9,7 +9,7 @@ Support functions for the Tarkwa one-class and positive-unlabelled prospectivity
 * compare_to_published() checks a finished run against the values reported in the manuscript.
 * make_synthetic() writes a small synthetic dataset in the input formats the workflow expects.
 
-None of these functions changes the analysis. The analysis itself is in workflow/s00 to s29.
+None of these functions changes the analysis. The analysis itself is in the section scripts s00 to s29.
 """
 
 from __future__ import annotations
@@ -46,19 +46,19 @@ def get_config(env_path: str | None = None) -> dict:
     path = env_path or ENV_PATH
     if not os.path.exists(path):
         raise FileNotFoundError(
-            f"Missing {path}. Copy .env.example to .env and edit the paths before running.")
+            f"Missing {path}. Copy env.example to .env and edit the paths before running.")
     return {k: _parse(v) for k, v in dotenv.dotenv_values(path).items() if v is not None}
 
 
 def apply_env_overrides(ns: dict, env_path: str | None = None) -> dict:
-    """Override the defaults set in workflow/s00_configuration.py with the values in .env.
+    """Override the defaults set in s00_configuration.py with the values in .env.
     Only names that s00 already defines can be overridden, so a misspelt key is reported
     instead of being ignored."""
     cfg = get_config(env_path)
     unknown = [k for k in cfg if k not in ns]
     if unknown:
         raise KeyError(f"Unknown setting(s) in {env_path or ENV_PATH}: {unknown}. "
-                       "Use the names defined in workflow/s00_configuration.py.")
+                       "Use the names defined in s00_configuration.py.")
     ns.update(cfg)
     print(f"Settings read from {env_path or ENV_PATH}: {', '.join(cfg)}")
     return cfg

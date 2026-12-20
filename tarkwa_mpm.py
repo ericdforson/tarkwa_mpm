@@ -5,7 +5,7 @@ Reproducibility module for the one-class and positive-unlabelled gold prospectiv
 Tarkwa goldfield, Ghana (Natural Resources Research).
 
 This is a clarity refactor of the analysis notebook. The logic, settings and random seeds are
-unchanged. The notebook cells are kept as thirty section scripts in workflow/, and run() executes
+unchanged. The notebook cells are kept as thirty section scripts (s00 to s29), and run() executes
 them in order in one shared namespace, exactly as the notebook was run from top to bottom.
 
 Typical use
@@ -45,7 +45,7 @@ import aux_func
 from aux_func import compare_to_published, make_synthetic, summary_statistics  # noqa: F401
 
 HERE = Path(__file__).resolve().parent
-WORKFLOW = HERE / "workflow"
+WORKFLOW = HERE / "workflow" if (HERE / "workflow").is_dir() else HERE   # flat layout as on GitHub
 SECTIONS = sorted(p.name for p in WORKFLOW.glob("s[0-9][0-9]_*.py"))
 
 
@@ -64,7 +64,7 @@ def run(start: str | None = None, stop: str | None = None, env: str = ".env",
     between notebook cells. Pass the returned namespace back in to continue a partial run.
     """
     if not os.path.exists(env):
-        raise FileNotFoundError(f"Missing {env}. Copy .env.example to .env and edit the paths first.")
+        raise FileNotFoundError(f"Missing {env}. Copy env.example to .env and edit the paths first.")
     aux_func.ENV_PATH = env
     if str(HERE) not in sys.path:
         sys.path.insert(0, str(HERE))

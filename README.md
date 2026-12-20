@@ -18,7 +18,8 @@ validated against measured low-grade assays.
 - `tarkwa_mpm.py`: top-level workflow, with `run()`, `reproduce_all()`, `summary_statistics()` and `make_synthetic()`.
 - `aux_func.py`: support functions (reading `.env`, checking a run against the published values,
   layer summaries, synthetic data).
-- `workflow/s00_configuration.py` to `workflow/s29_run_summary.py`: the thirty analysis sections, in order.
+- `s00_configuration.py` to `s29_run_summary.py`: the thirty analysis sections, run in order by `tarkwa_mpm.py`.
+- `env.example`: template of the `.env` settings file.
 - `expected_results.csv`: the key published values that `reproduce_all()` checks.
 
 | Sections | Content |
@@ -35,12 +36,12 @@ pip install -r requirements.txt
 ```
 
 ## Configure
-Copy `.env.example` to `.env` and edit the paths:
+Copy `env.example` to a file named `.env` (with the leading dot) and edit the paths:
 ```bash
-cp .env.example .env
+cp env.example .env
 ```
 A `.env` file **must** exist in the folder the code is run from. Any setting defined in
-`workflow/s00_configuration.py` can be overridden by a line of the same name in `.env`.
+`s00_configuration.py` can be overridden by a line of the same name in `.env`.
 
 ## Reproduce the published results
 ```python
@@ -68,7 +69,7 @@ import tarkwa_mpm as mpm
 mpm.make_synthetic("synthetic_demo")    # writes synthetic layers, points and geology
 ```
 Point `.env` at `synthetic_demo/` (the paths are printed) and run the workflow. The quick-test settings
-at the end of `.env.example` shorten the run to a few minutes. **The synthetic data are random and are
+at the end of `env.example` shorten the run to a few minutes. **The synthetic data are random and are
 NOT representative of the real dataset.** They reproduce the workflow, not the results, so the check
 against the published values is expected to fail on them.
 
