@@ -1,0 +1,39 @@
+table,key_column,key_value,filter_column,filter_value,column,value
+T3_performance_spatialCV.csv,Model,OC-SVM,,,AUC (presence-bg),0.8322
+T3_performance_spatialCV.csv,Model,GMM density,,,AUC (presence-bg),0.8077
+T3_performance_spatialCV.csv,Model,Bagging-PU,,,AUC (presence-bg),0.8876
+T3_performance_spatialCV.csv,Model,Elkan-Noto RF,,,AUC (presence-bg),0.8259
+T3_performance_spatialCV.csv,Model,MaxEnt,,,AUC (presence-bg),0.8405
+T3_performance_spatialCV.csv,Model,Isolation Forest,,,AUC (presence-bg),0.6757
+T3_performance_spatialCV.csv,Model,Autoencoder,,,AUC (presence-bg),0.597
+T3_performance_spatialCV.csv,Model,KNN benchmark,,,AUC (presence-bg),0.8894
+T3_performance_spatialCV.csv,Model,NB benchmark,,,AUC (presence-bg),0.8958
+T3_performance_spatialCV.csv,Model,RF benchmark,,,AUC (presence-bg),0.8948
+T3_performance_spatialCV.csv,Model,Consensus,,,AUC (presence-bg),0.8733
+T3_performance_spatialCV.csv,Model,Bagging-PU,,,Captured in top 10% area,0.5758
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,OC-SVM,Validation set,Measured lows (all),ROC AUC,0.5003
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,GMM density,Validation set,Measured lows (all),ROC AUC,0.5171
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,Bagging-PU,Validation set,Measured lows (all),ROC AUC,0.5753
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,Elkan-Noto RF,Validation set,Measured lows (all),ROC AUC,0.5577
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,MaxEnt,Validation set,Measured lows (all),ROC AUC,0.5397
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,Isolation Forest,Validation set,Measured lows (all),ROC AUC,0.6401
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,Autoencoder,Validation set,Measured lows (all),ROC AUC,0.5334
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,KNN benchmark,Validation set,Measured lows (all),ROC AUC,0.5724
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,NB benchmark,Validation set,Measured lows (all),ROC AUC,0.6077
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,RF benchmark,Validation set,Measured lows (all),ROC AUC,0.6028
+T17_validation_measured_lows_and_pseudoabsences.csv,Model,Consensus,Validation set,Measured lows (all),ROC AUC,0.5396
+T19_group_permutation_importance.csv,Unnamed: 0,OC-SVM,,,Structural share of group importance,0.5253
+T19_group_permutation_importance.csv,Unnamed: 0,GMM density,,,Structural share of group importance,0.4648
+T19_group_permutation_importance.csv,Unnamed: 0,Bagging-PU,,,Structural share of group importance,0.539
+T19_group_permutation_importance.csv,Unnamed: 0,Elkan-Noto RF,,,Structural share of group importance,0.5869
+T19_group_permutation_importance.csv,Unnamed: 0,MaxEnt,,,Structural share of group importance,0.567
+T19_group_permutation_importance.csv,Unnamed: 0,Isolation Forest,,,Structural share of group importance,0.9221
+T19_group_permutation_importance.csv,Unnamed: 0,Autoencoder,,,Structural share of group importance,1.0
+T19_group_permutation_importance.csv,Unnamed: 0,KNN benchmark,,,Structural share of group importance,0.632
+T19_group_permutation_importance.csv,Unnamed: 0,NB benchmark,,,Structural share of group importance,0.481
+T19_group_permutation_importance.csv,Unnamed: 0,RF benchmark,,,Structural share of group importance,0.5963
+T21_summary.csv,Model,KNN benchmark,,,AUC_mean,0.889
+T21_summary.csv,Model,NB benchmark,,,AUC_mean,0.8768
+T21_summary.csv,Model,RF benchmark,,,AUC_mean,0.8891
+T26c_zone_tests_by_host_unit.csv,Test,"Fisher exact, dual-control zone against the other zones",,,p,0.019
+T26c_zone_tests_by_host_unit.csv,Test,"Chi-square, all zones",,,p,0.0604

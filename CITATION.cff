@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Tarkwa one-class and positive-unlabelled mineral prospectivity mapping: reproducibility code"
+type: software
+authors:
+  - family-names: Forson
+    given-names: Eric Dominic
+    affiliation: "Department of Physics, University of Ghana, Legon, Accra, Ghana"
+  - family-names: Amponsah
+    given-names: Prince Ofori
+    affiliation: "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"
+version: "2.0.0"
+license: MIT
+keywords:
+  - mineral prospectivity mapping
+  - positive-unlabelled learning
+  - one-class classification
+  - spatial cross-validation
+  - Tarkwa
