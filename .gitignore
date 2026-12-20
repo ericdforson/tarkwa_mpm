@@ -1,1 +1,5 @@
-
+.env
+data/
+outputs/
+synthetic_demo/
+__pycache__/
